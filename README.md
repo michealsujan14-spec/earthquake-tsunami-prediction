@@ -1,9 +1,6 @@
-# earthquake-tsunami-prediction
-PyTorch-based deep learning model for earthquake detection and tsunami prediction using seismic waveform data with 95% accuracy.
-
 # Earthquake & Tsunami Prediction Model 🌍🌊
 
-PyTorch-based deep learning model for earthquake detection and tsunami prediction using seismic waveform datasets.
+PyTorch-based deep learning model for earthquake detection and tsunami prediction using seismic waveform datasets.PyTorch-based deep learning model for earthquake detection and tsunami prediction using seismic waveform data with 95% accuracy.
 
 ## Features
 
